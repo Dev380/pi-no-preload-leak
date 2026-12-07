@@ -1,0 +1,44 @@
+{
+	"name": "pi-no-preload-leak",
+	"version": "0.1.0",
+	"description": "Pi extension that keeps LD_PRELOAD out of the processes Pi spawns",
+	"type": "module",
+	"keywords": [
+		"pi-package",
+		"pi-extension",
+		"nix",
+		"ld-preload",
+		"environment"
+	],
+	"author": "Dev380",
+	"license": "MIT",
+	"files": [
+		"src",
+		"README.md",
+		"LICENSE"
+	],
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/Dev380/pi-no-preload-leak.git"
+	},
+	"pi": {
+		"extensions": [
+			"./src/index.ts"
+		]
+	},
+	"scripts": {
+		"test": "node --test tests/*.test.ts",
+		"check": "tsc --noEmit"
+	},
+	"engines": {
+		"node": ">=22.19.0"
+	},
+	"peerDependencies": {
+		"@earendil-works/pi-coding-agent": "*"
+	},
+	"devDependencies": {
+		"@earendil-works/pi-coding-agent": "^1.6.1",
+		"@types/node": "^24.0.0",
+		"typescript": "^5.9.0"
+	}
+}
